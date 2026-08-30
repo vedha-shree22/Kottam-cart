@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Koottam Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">
+            🥕 Koottam Cart
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#order">Order</a>
+            <a href="#ai">AI Forecast</a>
+            <a href="#farmer">Farmer</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+
+            <p class="small-title">COMMUNITY GROUP BUYING</p>
+
+            <h1>
+                Together We Buy,
+                <span>Farmers Thrive.</span>
+            </h1>
+
+            <p>
+                Fresh vegetables directly from local farmers
+                to neighbourhood families through community
+                group buying.
+            </p>
+
+            <div class="buttons">
+                <button onclick="goToOrder()">Order Vegetables</button>
+                <button class="secondary" onclick="goToAI()">
+                    View AI Forecast
+                </button>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            🥦 🥕 🍅
+            <br>
+            🧅 🥔 🌽
+        </div>
+
+    </section>
+
+
+    <!-- PROBLEM -->
+    <section class="problem">
+
+        <h2>The Problem</h2>
+
+        <p class="section-description">
+            Farmers and customers face problems because of
+            inefficient supply chains and uncertain demand.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">👨‍🌾</div>
+                <h3>Low Farmer Income</h3>
+                <p>
+                    Farmers may receive lower prices due to
+                    multiple intermediaries.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">💰</div>
+                <h3>High Customer Prices</h3>
+                <p>
+                    Customers pay more because of additional
+                    supply-chain costs.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🥬</div>
+                <h3>Food Wastage</h3>
+                <p>
+                    Uncertain demand can result in excess
+                    production and wastage.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+    <section class="how">
+
+        <h2>How Koottam Cart Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+                <div>1</div>
+                <h3>Customer Orders</h3>
+                <p>
+                    Customers place vegetable orders
+                    through WhatsApp.
+                </p>
+            </div>
+
+            <div class="step">
+                <div>2</div>
+                <h3>Orders Combined</h3>
+                <p>
+                    Neighbourhood orders are aggregated
+                    into one community demand.
+                </p>
+            </div>
+
+            <div class="step">
+                <div>3</div>
+                <h3>AI Predicts Demand</h3>
+                <p>
+                    AI helps estimate upcoming vegetable
+                    requirements.
+                </p>
+            </div>
+
+            <div class="step">
+                <div>4</div>
+                <h3>Farmer Supplies</h3>
+                <p>
+                    Farmers supply according to the
+                    consolidated requirement.
+                </p>
+            </div>
+
+            <div class="step">
+                <div>5</div>
+                <h3>Community Pickup</h3>
+                <p>
+                    Customers collect their orders from
+                    a nearby pickup point.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORDER -->
+    <section id="order" class="order">
+
+        <h2>Order Vegetables</h2>
+
+        <p class="section-description">
+            Select vegetables for your community order.
+        </p>
+
+        <div class="order-container">
+
+            <div class="vegetable">
+
+                <span>🍅 Tomato</span>
+
+                <strong>₹40/kg</strong>
+
+                <div class="quantity">
+
+                    <button onclick="changeQuantity('tomato', -1)">
+                        −
+                    </button>
+
+                    <span id="tomato">0</span>
+
+                    <button onclick="changeQuantity('tomato', 1)">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="vegetable">
+
+                <span>🧅 Onion</span>
+
+                <strong>₹45/kg</strong>
+
+                <div class="quantity">
+
+                    <button onclick="changeQuantity('onion', -1)">
+                        −
+                    </button>
+
+                    <span id="onion">0</span>
+
+                    <button onclick="changeQuantity('onion', 1)">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="vegetable">
+
+                <span>🥕 Carrot</span>
+
+                <strong>₹50/kg</strong>
+
+                <div class="quantity">
+
+                    <button onclick="changeQuantity('carrot', -1)">
+                        −
+                    </button>
+
+                    <span id="carrot">0</span>
+
+                    <button onclick="changeQuantity('carrot', 1)">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="vegetable">
+
+                <span>🥔 Potato</span>
+
+                <strong>₹35/kg</strong>
+
+                <div class="quantity">
+
+                    <button onclick="changeQuantity('potato', -1)">
+                        −
+                    </button>
+
+                    <span id="potato">0</span>
+
+                    <button onclick="changeQuantity('potato', 1)">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="total">
+
+                <h3>
+                    Total:
+                    ₹<span id="total">0</span>
+                </h3>
+
+                <button onclick="placeOrder()">
+                    Place Group Order
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- AI FORECAST -->
+    <section id="ai" class="ai">
+
+        <p class="small-title">ARTIFICIAL INTELLIGENCE</p>
+
+        <h2>AI Demand Forecast</h2>
+
+        <p class="section-description">
+            Prototype forecast based on historical order patterns,
+            seasonal/festival information and weather inputs.
+        </p>
+
+
+        <div class="ai-dashboard">
+
+            <div class="forecast-card">
+                <span>🍅</span>
+                <h3>Tomato</h3>
+                <strong>100 kg</strong>
+                <p>Predicted demand</p>
+            </div>
+
+            <div class="forecast-card">
+                <span>🧅</span>
+                <h3>Onion</h3>
+                <strong>140 kg</strong>
+                <p>Predicted demand</p>
+            </div>
+
+            <div class="forecast-card">
+                <span>🥕</span>
+                <h3>Carrot</h3>
+                <strong>65 kg</strong>
+                <p>Predicted demand</p>
+            </div>
+
+            <div class="forecast-card">
+                <span>🥔</span>
+                <h3>Potato</h3>
+                <strong>85 kg</strong>
+                <p>Predicted demand</p>
+            </div>
+
+        </div>
+
+
+        <div class="ai-flow">
+
+            <span>Historical Orders</span>
+
+            →
+
+            <span>Festival Data</span>
+
+            →
+
+            <span>Weather Data</span>
+
+            →
+
+            <strong>🤖 AI Forecast</strong>
+
+            →
+
+            <span>Farmer Supply</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- FARMER -->
+    <section id="farmer" class="farmer">
+
+        <h2>Farmer Dashboard</h2>
+
+        <p class="section-description">
+            Consolidated demand received from the community.
+        </p>
+
+        <div class="farmer-dashboard">
+
+            <div>
+                <h3>📍 Madurai Community Hub</h3>
+                <p>Tomorrow's demand</p>
+            </div>
+
+            <div class="demand">
+                <span>Tomato</span>
+                <strong>100 kg</strong>
+            </div>
+
+            <div class="demand">
+                <span>Onion</span>
+                <strong>140 kg</strong>
+            </div>
+
+            <div class="demand">
+                <span>Carrot</span>
+                <strong>65 kg</strong>
+            </div>
+
+            <div class="demand">
+                <span>Potato</span>
+                <strong>85 kg</strong>
+            </div>
+
+            <button onclick="acceptDemand()">
+                Accept Demand
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- IMPACT -->
+    <section class="impact">
+
+        <h2>Our Expected Impact</h2>
+
+        <div class="impact-container">
+
+            <div>
+                <strong>20%</strong>
+                <p>Target Customer Savings</p>
+            </div>
+
+            <div>
+                <strong>25%</strong>
+                <p>Target Farmer Income Improvement</p>
+            </div>
+
+            <div>
+                <strong>70%+</strong>
+                <p>Target Repeat Orders</p>
+            </div>
+
+            <div>
+                <strong>↓</strong>
+                <p>Food Wastage</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>KOOTTAM CART</h2>
+
+        <p>
+            Together We Buy, Farmers Thrive, Communities Grow.
+        </p>
+
+        <p>
+            Hackathon Prototype • Smart Tim
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

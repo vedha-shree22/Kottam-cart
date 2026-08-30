@@ -1,0 +1,513 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7f0;
+    color: #28302a;
+}
+
+
+/* NAVIGATION */
+
+header {
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 7%;
+
+    background: #1c4330;
+    color: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d9c98c;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 70px 10%;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.small-title {
+    color: #566f2e;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin: 20px 0;
+    color: #1c4330;
+}
+
+.hero h1 span {
+    color: #566f2e;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    background: #1c4330;
+    color: white;
+
+    border: none;
+
+    padding: 13px 25px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: #566f2e;
+}
+
+.secondary {
+    background: #a6975c;
+}
+
+.hero-image {
+    font-size: 70px;
+    line-height: 1.5;
+    text-align: center;
+
+    padding: 60px;
+
+    background: #e5edda;
+
+    border-radius: 50%;
+}
+
+
+/* COMMON */
+
+section {
+    padding: 80px 10%;
+}
+
+h2 {
+    text-align: center;
+    color: #1c4330;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    line-height: 1.6;
+}
+
+
+/* PROBLEM */
+
+.problem {
+    background: white;
+}
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.card {
+    padding: 30px;
+
+    border-radius: 15px;
+
+    background: #f8f7f0;
+
+    border: 1px solid #ddd8c2;
+
+    text-align: center;
+}
+
+.icon {
+    font-size: 45px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #1c4330;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+
+/* HOW */
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 15px;
+}
+
+.step {
+    text-align: center;
+}
+
+.step > div {
+    width: 50px;
+    height: 50px;
+
+    background: #1c4330;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: auto;
+
+    font-weight: bold;
+}
+
+.step h3 {
+    margin: 15px 0 8px;
+    color: #1c4330;
+}
+
+.step p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* ORDER */
+
+.order {
+    background: white;
+}
+
+.order-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.vegetable {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px;
+
+    margin-bottom: 12px;
+
+    border: 1px solid #ddd8c2;
+
+    border-radius: 10px;
+
+    background: #f8f7f0;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quantity button {
+    width: 35px;
+    height: 35px;
+    padding: 0;
+}
+
+.total {
+    text-align: right;
+    margin-top: 25px;
+}
+
+.total h3 {
+    margin-bottom: 15px;
+}
+
+
+/* AI */
+
+.ai {
+    background: #e5edda;
+}
+
+.ai-dashboard {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+.forecast-card {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.forecast-card span {
+    font-size: 35px;
+}
+
+.forecast-card h3 {
+    margin: 10px 0;
+}
+
+.forecast-card strong {
+    font-size: 28px;
+    color: #1c4330;
+}
+
+.forecast-card p {
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.ai-flow {
+    margin: 45px auto 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    font-size: 14px;
+}
+
+.ai-flow span,
+.ai-flow strong {
+    padding: 12px 16px;
+
+    background: white;
+
+    border-radius: 8px;
+}
+
+.ai-flow strong {
+    background: #1c4330;
+    color: white;
+}
+
+
+/* FARMER */
+
+.farmer {
+    background: white;
+}
+
+.farmer-dashboard {
+    max-width: 700px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    background: #f8f7f0;
+
+    border: 1px solid #ddd8c2;
+}
+
+.farmer-dashboard > div:first-child {
+    margin-bottom: 25px;
+}
+
+.demand {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 15px;
+
+    background: white;
+
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+}
+
+
+/* IMPACT */
+
+.impact-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+.impact-container div {
+    text-align: center;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+}
+
+.impact-container strong {
+    font-size: 40px;
+    color: #1c4330;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #1c4330;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 50px;
+}
+
+footer h2 {
+    color: white;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .cards,
+    .ai-dashboard,
+    .impact-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .cards,
+    .ai-dashboard,
+    .impact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .vegetable {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
